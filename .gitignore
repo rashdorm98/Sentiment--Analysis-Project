@@ -1,0 +1,8 @@
+__pycache__ 
+*.pyc  
+*.env  
+__pycache__ 
+*.egg-info/ 
+fine_tuned_sentiment_model 
+*safetensors 
+*.bin 
